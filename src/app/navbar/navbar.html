@@ -1,0 +1,14 @@
+<header class="main-header">
+    <div class="logo-area">🎒 PokéManager Hub</div>
+    
+    <nav class="navigation-bar">
+      <!-- Link paths match your app.routes.ts definition keys exactly -->
+      <a routerLink="home" routerLinkActive="active-route">Home Base</a>
+      <a routerLink="regions" routerLinkActive="active-route">Regional Teams</a>
+      <a routerLink="mart" routerLinkActive="active-route">PokéMart Shop</a>
+    </nav>
+    
+    <!-- Dynamically displays the current bag tracking collection array slot size -->
+    <div class="cart-pill">🛒 Bag: {{ dataService.cart().length }} slots</div>
+  </header>
+  

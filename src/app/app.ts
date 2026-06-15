@@ -1,12 +1,17 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { NavbarComponent } from './navbar/navbar'; // FIXED: Points directly to your folder path location
+import { PokemartComponent } from './pokemart';
+import { PokemonRegionsComponent } from './pokemon-regions';
+import { HomeComponent } from './home';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [RouterOutlet, NavbarComponent, PokemartComponent, PokemonRegionsComponent, HomeComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
-export class App {
-  protected readonly title = signal('FavoritePokemon');
+export class AppComponent {
+  title = 'FavoritePokemon';
 }

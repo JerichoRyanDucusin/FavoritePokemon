@@ -1,0 +1,41 @@
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1e293b;
+    padding: 1rem 2rem;
+    color: white;
+    font-family: Arial, sans-serif;
+  }
+  
+  .logo-area { 
+    font-weight: bold; 
+    font-size: 1.25rem; 
+  }
+  
+  .navigation-bar a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin: 0 1rem;
+    font-weight: 500;
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+  }
+  
+  .navigation-bar a:hover { 
+    color: white; 
+  }
+  
+  .active-route { 
+    background-color: #3b82f6; 
+    color: white !important; 
+  }
+  
+  .cart-pill { 
+    background-color: #eab308; 
+    padding: 0.5rem 1rem; 
+    color: #1e293b; 
+    font-weight: bold; 
+    border-radius: 9999px; 
+  }
+  
